@@ -6,7 +6,7 @@
 
 A tiny Node program that writes one funny one-line programmer joke to the entry file.
 
-> My code works and I don't know why. My code doesn't work and I don't know why. Either way, I'm the senior developer now.
+> My code works and I don't know why. My code doesn't work and I don't know why. Either way, I got promoted.
 
 ## Run it
 
@@ -14,7 +14,7 @@ A tiny Node program that writes one funny one-line programmer joke to the entry 
 node main.ts
 ```
 
-Writes the entry to `/output/entry.txt` (120 chars). `main.ts` refuses to write anything if the entry is empty or over the 140-char one-line cap, and leaves the output file at mode 0644.
+Writes the entry to `/output/entry.txt` (106 chars). `main.ts` refuses to write anything if the entry is empty or over the 140-char one-line cap, and leaves the output file at mode 0644. The joke keeps the classic parallel setup — code works / code doesn't work, same shrug either way — and lands the punchline on the promotion instead of the job title, so it reads faster with nothing cut from the joke itself.
 
 ---
 
